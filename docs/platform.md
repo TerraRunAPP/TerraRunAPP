@@ -10,9 +10,11 @@
 
 ```mermaid
 flowchart TB
-    subgraph Client["iOS App"]
-        UI[SwiftUI · MapKit · HealthKit]
+    subgraph Client["Мобильный клиент"]
+        UI[Flutter · Atlas 2026]
+        Native[iOS 15+ · Android 8+]
         Local[Локальное состояние + offline-first]
+        UI --> Native
         UI --> Local
     end
 
@@ -22,7 +24,10 @@ flowchart TB
         Media[Медиа-хранилище]
         Push[Push-уведомления]
         Pay[Платежи]
-        API --> Geo & Media & Push & Pay
+        API --> Geo
+        API --> Media
+        API --> Push
+        API --> Pay
     end
 
     subgraph Web["terrarun.ru"]
@@ -39,10 +44,12 @@ flowchart TB
 
 | Слой | Технологии |
 |------|------------|
-| **Клиент** | iOS 17+, SwiftUI, MapKit, HealthKit, StoreKit 2 |
+| **Клиент** | Flutter, Atlas 2026, iOS 15+, Android 8+ (API 26+) |
+| **Карты и здоровье** | Картографический SDK, Apple Health, Health Connect, BLE-пульс |
+| **Платежи** | App Store, Google Play, RuStore, веб-оплата |
 | **Сервер** | Go, PostgreSQL + PostGIS, Redis, object storage |
 | **Инфраструктура** | Docker, nginx, SSL, CI/CD, мониторинг |
-| **Интеграции** | Apple / VK / email auth, APNs, платёжные провайдеры |
+| **Интеграции** | Email / VK ID / Yandex ID, Strava, APNs, FCM |
 
 ---
 
@@ -57,7 +64,8 @@ flowchart TB
 - World Journey и гео-активности
 - Подписки и платежи
 - Push-уведомления
-- ИИ-тренер (в разработке)
+- Кабинеты тренера и организатора
+- ИИ-планы тренировок
 
 **Для технических партнёров:** по запросу предоставляем brief и условия доступа к API — [dev@terrarun.ru](mailto:dev@terrarun.ru).
 
@@ -65,6 +73,7 @@ flowchart TB
 
 ## Принципы
 
+- **Один клиент — две платформы.** iOS и Android получают один продукт и один дизайн.
 - **Offline-first** на клиенте — приложение работает без сети, синхронизация в фоне.
 - **Серверная геометрия** — конфликты территорий решаются на стороне платформы.
 - **Приватность** — персональные данные обрабатываются согласно [политике конфиденциальности](https://terrarun.ru/privacy.html).

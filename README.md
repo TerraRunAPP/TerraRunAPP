@@ -4,11 +4,12 @@
 
 **Active Gaming для бегунов** — мобильная экосистема, где карта становится игровым полем.
 
-[![Сайт](https://img.shields.io/badge/сайт-terrarun.ru-FF8F16?style=for-the-badge)](https://terrarun.ru)
+[![Сайт](https://img.shields.io/badge/сайт-terrarun.ru-FF7A18?style=for-the-badge)](https://terrarun.ru)
 [![Telegram](https://img.shields.io/badge/Telegram-@terrarun__official-26A5E4?style=for-the-badge)](https://t.me/terrarun_official)
-[![Статус](https://img.shields.io/badge/статус-MVP%20%2F%20закрытая%20бета-blue?style=for-the-badge)](https://terrarun.ru)
+[![Платформы](https://img.shields.io/badge/iOS%20+%20Android-Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://terrarun.ru)
+[![Статус](https://img.shields.io/badge/клиент-1.0%20·%20Atlas%202026-25E0C4?style=for-the-badge)](https://terrarun.ru)
 
-> **One-liner:** Strava встречает Pokémon GO для бегунов — с тренировочным дневником, клубами и ИИ-тренером.
+> **One-liner:** Strava встречает Pokémon GO для бегунов — с тренировочным дневником, клубами и ИИ-планами.
 
 ---
 
@@ -20,24 +21,24 @@
 
 | Что есть здесь | Чего здесь нет |
 |----------------|----------------|
-| Описание продукта и функций | Исходный код iOS / backend |
+| Описание продукта и функций | Исходный код клиента / backend |
 | Высокоуровневая архитектура | Схемы БД, внутренние API |
-| Дорожная карта и статус MVP | Конфиги деплоя и секреты |
+| Дорожная карта и статус | Конфиги деплоя и секреты |
 | Контакты и партнёрские форматы | Внутренние чеклисты и аудиты |
 
 ---
 
 ## Продукт в двух словах
 
-TerraRun объединяет **карту, тренировки, социальную сеть и монетизацию** в одном iOS-приложении:
+TerraRun объединяет **карту, тренировки, социальную сеть и монетизацию** в одном приложении на **iOS и Android**:
 
-- **Захват территорий** — замкнутый GPS-маршрут превращается в полигон на карте; зоны могут пересекаться и «переходить» между бегунами.
-- **Тренировочный дневник** — планы, тренды, HealthKit, беговые калькуляторы.
+- **Захват территорий** — GPS-маршрут превращается в зону на карте; пересечения пересчитываются на сервере.
+- **Тренировочный дневник** — планы, калькуляторы, ИИ-планы, Apple Health / Health Connect.
 - **Сообщество** — лента, клубы, события, чаты, trail flags (следы пробежек на карте).
-- **World Journey** — мета-квест «Москва → Владивосток» по накопленной дистанции.
-- **ИИ-тренер «Марк Терри»** — персональные планы и разбор тренировок (в roadmap).
+- **World Journey** — мета-квест «вокруг света» по шагам и дистанции из Health.
+- **Партнёрский слой** — кабинеты тренера и организатора забегов.
 
-**Платформы:** iOS 17+ (SwiftUI) · облачный API · [terrarun.ru](https://terrarun.ru)
+**Платформы:** iOS 15+ · Android 8+ · Flutter · Atlas 2026 · облачный API · [terrarun.ru](https://terrarun.ru)
 
 ---
 
@@ -59,7 +60,7 @@ TerraRun объединяет **карту, тренировки, социаль
 ## Быстрые ссылки
 
 - **Сайт:** [terrarun.ru](https://terrarun.ru)
-- **Предрегистрация на бету:** [terrarun.ru/#preorder](https://terrarun.ru/#preorder)
+- **Предрегистрация / беты:** [terrarun.ru/#preorder](https://terrarun.ru/#preorder)
 - **Партнёрства:** [partners@terrarun.ru](mailto:partners@terrarun.ru)
 - **Пресса:** [pr@terrarun.ru](mailto:pr@terrarun.ru)
 - **API и интеграции:** [dev@terrarun.ru](mailto:dev@terrarun.ru)

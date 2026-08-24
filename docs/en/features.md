@@ -6,40 +6,44 @@ English · [Русский](../features.md)
 
 ### 1. Map and territory capture
 
-- Closed GPS route → polygon on the map (outline follows the real track).
-- Conflicts: overlap with another user’s zone is recalculated on the server — the overlapping area transfers to the new owner.
-- Difficulty layers (beginner / advanced / expert).
-- Zone customization: color and texture (Premium).
+- GPS route → zone on the map (outline follows the real track).
+- Conflicts: overlap with another user’s zone is recalculated on the server.
+- Map modes: overview, free capture, geotags, clubs, events, World Journey.
+- Zone customization: color and styling (Premium).
 - Shared map for all users in a region.
 
 ### 2. Training and health
 
-- Apple Fitness–style log: summary, plans, trends, exercises.
-- **HealthKit** integration (running, walking, distance, heart rate).
-- **8 running calculators** (pace, VDOT, heart rate, calories, etc.).
-- Cloud session sync; trail flags — “run flags” on the map for other runners.
+- Log: summary, plans, trends, exercises.
+- **Apple Health** and **Health Connect** (running, walking, steps, distance, heart rate).
+- Running calculators (pace, VDOT, heart rate, calories, etc.).
+- AI training plans.
+- Live run: GPS, pause, BLE heart-rate strap, post-run, history.
+- Trail flags — “run flags” on the map for other runners.
 
 ### 3. Social layer
 
 - Activity feed, likes, comments.
 - **Clubs** (including private — Premium): rankings, member mileage.
-- **Events** and race catalog.
-- Chats and push notifications.
-- Public profiles, album, hero block on the map.
+- **Events** and race catalog, tickets.
+- Chats (direct, groups, channels) and push notifications.
+- Public profiles, achievements, store.
+
+> Coach, club, and event catalogs in the app are rolled out in stages.
 
 ### 4. “Traveler” (World Journey)
 
-- Meta-game: virtual route **Moscow → Vladivostok** based on accumulated distance.
-- Friends on the map, club rankings, POI bonuses.
+- Meta-game: virtual **around-the-world** route from Health steps and distance.
+- Friends on the map, club and world rankings, virtual POIs.
 - Long-term engagement mechanics.
 
 Learn more: [terrarun.ru/traveler.html](https://terrarun.ru/traveler.html)
 
-### 5. AI coach “Mark Terry”
+### 5. Partner layer
 
-- Personal plan generation and completed workout analysis.
-- Premium limits and quotas for Free users.
-- Status: demo mode; full rollout — on the roadmap.
+- **Coach:** profile, packages, CRM, schedule, analytics, payout.
+- **Organizer:** race wizard, route, tickets, participants, KPIs.
+- Coach geotags on the map.
 
 ---
 
@@ -47,16 +51,17 @@ Learn more: [terrarun.ru/traveler.html](https://terrarun.ru/traveler.html)
 
 | Tab | Contents |
 |-----|----------|
-| **Map** | Territories, run session, geotags, clubs, events, World Journey, trail flags |
-| **Training** | Log, plans, AI coach, calculators, HealthKit |
-| **Community** | Feed, posts, coaches, clubs |
-| **Chats** | Direct and group conversations |
-| **Profile** | Settings, Premium, achievements, album, statistics |
+| **Map** | Territories, run session, geotags, drops, World Journey, trail flags |
+| **Training** | Plans, AI plans, calculators, Health |
+| **Community** | Feed, clubs, coaches, events |
+| **Chats** | Direct messages, groups, channels |
+| **Profile** | Settings, Premium, devices, achievements, history |
 
 ---
 
 ## Additional modes
 
-- **TerraLuna** — lunar map and audio guides ([terrarun.ru/terraluna.html](https://terrarun.ru/terraluna.html))
 - **Trail flags** — run traces on the shared map ([terrarun.ru/trail.html](https://terrarun.ru/trail.html))
-- **Geo-drops** — geolocation rewards on the map ([terrarun.ru/drops.html](https://terrarun.ru/drops.html))
+- **Geo-drops / Battle drop** — geolocation rewards and competitive collectibles ([terrarun.ru/drops.html](https://terrarun.ru/drops.html))
+- **Virtual run** — a virtual race along a route
+- **TerraLuna** — lunar map and audio guides ([terrarun.ru/terraluna.html](https://terrarun.ru/terraluna.html))

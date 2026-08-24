@@ -2,53 +2,55 @@
 
 English · [Русский](../roadmap.md)
 
-*Updated: July 2026*
+*Updated: August 2026*
 
 ---
 
-## Current MVP status
+## Current status
 
 | Component | Status |
 |-----------|--------|
-| iOS app (SwiftUI) | **MVP, stable builds** |
+| iOS + Android client (Flutter, Atlas 2026) | **1.0, production API** |
 | Backend API | **Deployed to production** |
 | Territories, conflicts, map | **Working end-to-end** |
-| Auth (Apple, VK, email) | **Working** |
-| Push notifications (APNs) | **Integrated** |
+| Auth (email, VK ID, Yandex ID) | **Working** |
+| Health (HealthKit / Health Connect) | **Working** |
+| Push (APNs + FCM) | **Integrated** |
 | Media (cloud storage) | **Working** |
-| Payments (web + App Store) | **Integrated, final verification before release** |
-| App Store | **Preparing for publication** |
-| AI coach | **Demo mode; full rollout — on the roadmap** |
+| Premium (App Store / Play / RuStore / web) | **Integrated** |
+| World Journey | **Working** |
+| Coach and organizer dashboards | **Built; in-app catalogs roll out in stages** |
+| AI plans | **Available in training; further expansion on the roadmap** |
 
-**Stage:** working MVP / closed beta. Audience — early adopters and pilot clubs.
+**Stage:** working 1.0 client on both platforms. Audience — early adopters, pilot clubs, and stores.
 
 ---
 
 ## Founders program
 
-The first **300** closed beta users get **6 months of Premium free**.
+The first **300** registrations receive **3 months of Premium**.
 
-- Beta pre-registration: [terrarun.ru/#preorder](https://terrarun.ru/#preorder)
+- Pre-registration: [terrarun.ru/#preorder](https://terrarun.ru/#preorder)
 - Details: [terrarun.ru](https://terrarun.ru/#premium)
 
 ---
 
 ## Roadmap (indicative)
 
-| Quarter | Focus |
-|---------|-------|
-| **Q3 2026** | App Store launch, Premium limits enabled, AI coach on server |
-| **Q4 2026** | Partner POI and sponsored challenges, organizer dashboard |
-| **Q1 2027** | Android (evaluation), B2B API expansion, real-time feed |
-| **Q2 2027** | International localization, integrations (Strava import, Garmin) |
+| Period | Focus |
+|--------|-------|
+| **Now (Q3 2026)** | Flutter client on iOS and Android, production API, Premium in stores |
+| **Q4 2026** | Public storefronts, opening club / coach / event catalogs, partner POIs |
+| **Q1 2027** | Organizer dashboard in production, B2B API expansion, real-time feed |
+| **Q2 2027** | International localization, Garmin, deeper Strava |
 
 ---
 
 ## Honest stage assessment
 
-TerraRun is a **working MVP**, not a mature product with a million-user base:
+TerraRun is a **live 1.0 product**, not a concept and not a million-user service:
 
-- Some features (AI coach, organizer dashboard) are in **demo / beta**.
+- Some social catalogs (clubs, coaches, events) roll out **in stages**.
 - Infrastructure scaling and content moderation are tasks before mass marketing.
 - Open to **pilot partnerships** with limited scope and measurable results in 4–8 weeks.
 

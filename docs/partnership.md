@@ -66,7 +66,7 @@
 
 | Действие | Контакт |
 |----------|---------|
-| Демо приложения (TestFlight / встреча) | [partners@terrarun.ru](mailto:partners@terrarun.ru) |
+| Демо приложения (TestFlight / Android / встреча) | [partners@terrarun.ru](mailto:partners@terrarun.ru) |
 | Пилотный POI или клубный челлендж (4–8 нед.) | [partners@terrarun.ru](mailto:partners@terrarun.ru) |
 | Технический brief по API | [dev@terrarun.ru](mailto:dev@terrarun.ru) |
 | Media kit и скриншоты | [pr@terrarun.ru](mailto:pr@terrarun.ru) |

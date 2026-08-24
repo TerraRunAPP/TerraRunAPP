@@ -66,7 +66,7 @@ English · [Русский](../partnership.md)
 
 | Action | Contact |
 |--------|---------|
-| App demo (TestFlight / meeting) | [partners@terrarun.ru](mailto:partners@terrarun.ru) |
+| App demo (TestFlight / Android / meeting) | [partners@terrarun.ru](mailto:partners@terrarun.ru) |
 | Pilot POI or club challenge (4–8 weeks) | [partners@terrarun.ru](mailto:partners@terrarun.ru) |
 | Technical API brief | [dev@terrarun.ru](mailto:dev@terrarun.ru) |
 | Media kit and screenshots | [pr@terrarun.ru](mailto:pr@terrarun.ru) |

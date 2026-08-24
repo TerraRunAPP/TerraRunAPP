@@ -10,9 +10,11 @@ High-level description for due diligence. **Implementation details, data schemas
 
 ```mermaid
 flowchart TB
-    subgraph Client["iOS App"]
-        UI[SwiftUI · MapKit · HealthKit]
+    subgraph Client["Mobile client"]
+        UI[Flutter · Atlas 2026]
+        Native[iOS 15+ · Android 8+]
         Local[Local state + offline-first]
+        UI --> Native
         UI --> Local
     end
 
@@ -22,7 +24,10 @@ flowchart TB
         Media[Media storage]
         Push[Push notifications]
         Pay[Payments]
-        API --> Geo & Media & Push & Pay
+        API --> Geo
+        API --> Media
+        API --> Push
+        API --> Pay
     end
 
     subgraph Web["terrarun.ru"]
@@ -39,10 +44,12 @@ flowchart TB
 
 | Layer | Technologies |
 |-------|--------------|
-| **Client** | iOS 17+, SwiftUI, MapKit, HealthKit, StoreKit 2 |
+| **Client** | Flutter, Atlas 2026, iOS 15+, Android 8+ (API 26+) |
+| **Maps & health** | Mapping SDK, Apple Health, Health Connect, BLE heart rate |
+| **Payments** | App Store, Google Play, RuStore, web checkout |
 | **Server** | Go, PostgreSQL + PostGIS, Redis, object storage |
 | **Infrastructure** | Docker, nginx, SSL, CI/CD, monitoring |
-| **Integrations** | Apple / VK / email auth, APNs, payment providers |
+| **Integrations** | Email / VK ID / Yandex ID, Strava, APNs, FCM |
 
 ---
 
@@ -57,7 +64,8 @@ Public list of API capabilities (without contracts or endpoints):
 - World Journey and geo activities
 - Subscriptions and payments
 - Push notifications
-- AI coach (in development)
+- Coach and organizer dashboards
+- AI training plans
 
 **For technical partners:** we provide a brief and API access terms on request — [dev@terrarun.ru](mailto:dev@terrarun.ru).
 
@@ -65,6 +73,7 @@ Public list of API capabilities (without contracts or endpoints):
 
 ## Principles
 
+- **One client, two platforms.** iOS and Android share one product and one design.
 - **Offline-first** on the client — the app works without network; sync runs in the background.
 - **Server-side geometry** — territory conflicts are resolved on the platform.
 - **Privacy** — personal data is processed per the [privacy policy](https://terrarun.ru/privacy.html).
