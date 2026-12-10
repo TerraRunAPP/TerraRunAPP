@@ -7,7 +7,7 @@
 [![Сайт](https://img.shields.io/badge/сайт-terrarun.ru-FF7A18?style=for-the-badge)](https://terrarun.ru)
 [![Telegram](https://img.shields.io/badge/Telegram-@terrarun__official-26A5E4?style=for-the-badge)](https://t.me/terrarun_official)
 [![Платформы](https://img.shields.io/badge/iOS%20+%20Android-Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://terrarun.ru)
-[![Статус](https://img.shields.io/badge/клиент-1.0%20·%20Atlas%202026-25E0C4?style=for-the-badge)](https://terrarun.ru)
+[![Статус](https://img.shields.io/badge/клиент-1.0.54%20·%20Atlas%202026-25E0C4?style=for-the-badge)](https://terrarun.ru)
 
 > **One-liner:** Strava встречает Pokémon GO для бегунов — с тренировочным дневником, клубами и ИИ-планами.
 

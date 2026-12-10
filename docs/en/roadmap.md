@@ -10,7 +10,7 @@ English · [Русский](../roadmap.md)
 
 | Component | Status |
 |-----------|--------|
-| iOS + Android client (Flutter, Atlas 2026) | **1.0, production API** |
+| iOS + Android client (Flutter, Atlas 2026) | **1.0.54, production API** |
 | Backend API | **Deployed to production** |
 | Territories, conflicts, map | **Working end-to-end** |
 | Auth (email, VK ID, Yandex ID) | **Working** |
@@ -60,3 +60,9 @@ TerraRun is a **live 1.0 product**, not a concept and not a million-user service
 
 - [SportTech accelerator finalist 2026](https://terrarun.ru/news/sporttech-finalist-2026.html)
 - All news: [terrarun.ru/news/](https://terrarun.ru/news/)
+
+## Recently in the client (1.0.54)
+
+- Feed: comment replies and reactions, liker avatars
+- In-app account deletion (store requirement)
+- Stabilized 7-day steps / activity chart
