@@ -2,7 +2,7 @@
 
 English · [Русский](../roadmap.md)
 
-*Updated: August 2026*
+*Updated: December 2026*
 
 ---
 
